@@ -1,0 +1,8 @@
+# Claude local settings
+.claude/settings.local.json
+.claude/*.local.json
+
+# Common development files
+.DS_Store
+*.log
+*.tmp

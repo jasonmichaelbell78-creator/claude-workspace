@@ -1,0 +1,7 @@
+# Local settings - keep personal preferences out of version control
+settings.local.json
+*.local.json
+
+# Temporary files
+*.tmp
+*.log
